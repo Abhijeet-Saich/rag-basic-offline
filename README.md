@@ -298,7 +298,7 @@ At this stage, the query is plain text.
 # 9. Query Embedding
 
 The user query is converted into an embedding vector using the same embedding model.
-
+ 
 Example:
 
 ```python
